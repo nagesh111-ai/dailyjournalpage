@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Journal Page</title>
+ 
+</head>
+<body>
+  <h1><b>Daily Journal page</b></h1>
+  
+  <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png"  width="200" height="200"  alt="Journal Icon" class="header-image" />
+  
+  <p><i>Use this page to capture your daily thoughts, goals, and reflections.</i></p>
+
+  <form>
+    <label for="date"><b>Date</b></label>
+    <input type="date" id="date" name="date" />
+    
+    <label for="goals"><b>Daily Goals / Intentions</b></label>
+    <textarea id="goals" name="goals" placeholder="What you want to focus on or achieve today"></textarea>
+
+    <label for="tasks"><b>To-Do List / Tasks</b></label>
+    <textarea id="tasks" name="tasks" placeholder="Specific things you need to get done"></textarea>
+
+    <label for="schedule"><b>Schedule / Appointments (optional)</b></label>
+    <textarea id="schedule" name="schedule" placeholder="Important meetings or events planned"></textarea>
+
+    <label for="gratitude"><b>Gratitude</b></label>
+    <textarea id="gratitude" name="gratitude" placeholder="Things you’re thankful for today"></textarea>
+
+    <label for="mood"><b>Mood / Energy Tracker (optional)</b></label>
+    <input type="text" id="mood" name="mood" placeholder="How you’re feeling emotionally or physically" />
+    
+    <label for="notes"><b>Notes / Brain Dump</b></label>
+    <textarea id="notes" name="notes" placeholder="Random thoughts, ideas, or reminders"></textarea>
+
+    <label for="reflection"><b>Reflection / End-of-Day Review</b></label>
+    <textarea id="reflection" name="reflection" placeholder="What went well, what didn’t, and what you learned"></textarea>
+    
+    <button type="button" onclick="saveEntry()">Save Your Entry</button>
+  </form>
+
+  <br />
+
+  <p><i>Need some inspiration? Watch this short video about journaling:</i></p>
+  <iframe width="100%" height="215" 
+  src="https://www.youtube.com/embed/E8vwGLMTx5I" 
+  title="Journaling Tips" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+  allowfullscreen>
+</iframe>
+</body>
+</html>
